@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biblioteca Simples</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <h1>Gerenciador da Biblioteca</h1>
+    <button class="adicionar_button" onclick="livroController.adicionarLivro()">Adicionar Livros</button>
+    <button class="listar_button" onclick="livroController.listarLivros()">Listar Livros Cadastrados</button>
+
+    <ul id="listaLivros"></ul>
+
+
+<script src="/repositories/livroRepository.js"></script>
+<script src="/services/livroService.js"></script>
+<script src="/controllers/livroController.js"></script>
+</body>
+</html>
